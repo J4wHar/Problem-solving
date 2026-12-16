@@ -1,5 +1,14 @@
-# Problem-solving
-Collection of LeetCode questions to ace the coding interview! - Created using [LeetHub](https://github.com/QasimWani/LeetHub)
+# LeetCode solutions
+
+I use this collection to practice algorithms and data structures in C++ and Java. Each directory is named after a problem and contains the solution alongside its prompt.
+
+## Where to start
+
+- [Merge intervals](0056-merge-intervals/) — combine overlapping ranges.
+- [Subarray sum equals K](0560-subarray-sum-equals-k/) — count contiguous ranges with a given sum.
+- [Shortest subarray with sum at least K](0862-shortest-subarray-with-sum-at-least-k/) — find the shortest qualifying range when values can be negative.
+
+[LeetHub](https://github.com/QasimWani/LeetHub) maintains the topic index below.
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
